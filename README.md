@@ -11,4 +11,4 @@ Android paket kimliği: `com.mehselam.sayustas`.
 
 Dosyalar 32 kHz; müzik stereo MP3 80 kbps, efektler mono PCM WAV 16 bit. Parça sınırları döngü için dairesel sentezlendi; seçilen mobil ses oynatıcıda MP3 gapless döngü ve cihaz uyumluluğunu test edin. Teknik codec doğrulaması yapıldı, telefonda dinleme/entegrasyon testi henüz yapılmadı.
 
-Bu özel depo uygulama sahibinin kullanımına hazırlanmıştır. Haricî üçüncü taraf lisanslı kayıt veya örnek kullanılmamıştır; açık kaynak lisans verilmemiştir. APK, erişim anahtarı, kullanıcı verisi ve reklam üretim kimlikleri depoya yüklenmemiştir.
+Bu herkese açık depo uygulama sahibinin FlutterFlow entegrasyonu için hazırlanmıştır. Haricî üçüncü taraf lisanslı kayıt veya örnek kullanılmamıştır; açık kaynak lisans verilmemiştir. APK, erişim anahtarı, kullanıcı verisi ve reklam üretim kimlikleri depoya yüklenmemiştir.
