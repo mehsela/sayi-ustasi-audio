@@ -1,0 +1,185 @@
+{
+  "version": "1.0",
+  "files": [
+    {
+      "path": "effects/achievement.wav",
+      "event": "Başarı",
+      "loop": false,
+      "duration_seconds": 0.63,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 40364,
+      "sha256": "34950d4f7815201ac36b8a7fc4839a3ef25523b987fd76bd2e45576ee73da80e"
+    },
+    {
+      "path": "effects/click.wav",
+      "event": "Menü tıklaması",
+      "loop": false,
+      "duration_seconds": 0.095,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 6124,
+      "sha256": "8467576b9386d177b215cc5d655938f4f7d7414729c3285bdbd86f74dc3636e5"
+    },
+    {
+      "path": "effects/countdown.wav",
+      "event": "Son saniyeler",
+      "loop": false,
+      "duration_seconds": 0.17,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 10924,
+      "sha256": "ad7ee994b41d58c5f1d84af9a624b57a8847ca0d38cf44c91c7aa045bf145a72"
+    },
+    {
+      "path": "effects/delete.wav",
+      "event": "Taş silme",
+      "loop": false,
+      "duration_seconds": 0.205,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 13164,
+      "sha256": "cf598c77332af375a3f4af2d6890e40657cb53e328402c469a7dbdfc6e3bece1"
+    },
+    {
+      "path": "effects/game_over.wav",
+      "event": "Oyun sonu",
+      "loop": false,
+      "duration_seconds": 0.69,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 44204,
+      "sha256": "a292c22e7537af651c6b2d376a4f0d1561e145665013fac7d84bdeeb150e195c"
+    },
+    {
+      "path": "effects/gift.wav",
+      "event": "Hediye",
+      "loop": false,
+      "duration_seconds": 0.64,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 41004,
+      "sha256": "8d3ae65b9dac20241fa324a69d9d277e49d373ff786b8d2f5126f27ddca42407"
+    },
+    {
+      "path": "effects/joker.wav",
+      "event": "Eşitleme jokeri",
+      "loop": false,
+      "duration_seconds": 0.425,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 27244,
+      "sha256": "194235370603888546f464811d40760135f856b460781f4edbf485b020dcace8"
+    },
+    {
+      "path": "effects/level_up.wav",
+      "event": "Lig yükselme",
+      "loop": false,
+      "duration_seconds": 0.735,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 47084,
+      "sha256": "75ac068b9225f052c978135342db26bb09a53b4cc8c174ee4522e648c2756117"
+    },
+    {
+      "path": "effects/merge.wav",
+      "event": "Birleşim",
+      "loop": false,
+      "duration_seconds": 0.255,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 16364,
+      "sha256": "55189d11dd323da9a97673939b3290220d63fe1d23d3664058b3e47a46d995e4"
+    },
+    {
+      "path": "effects/move.wav",
+      "event": "Taş hareketi",
+      "loop": false,
+      "duration_seconds": 0.13,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 8364,
+      "sha256": "1ec175a7b087ce025b0f8d01624a7b5c768eccd0f5cfe302940cf7c750bde611"
+    },
+    {
+      "path": "effects/record.wav",
+      "event": "Yeni rekor",
+      "loop": false,
+      "duration_seconds": 0.89,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 57004,
+      "sha256": "47c397eb7005a3ba306ac8edbd9b6b64ef2a51841cf8e359fab848bb96b5ddf8"
+    },
+    {
+      "path": "effects/rescue.wav",
+      "event": "Kurtarma",
+      "loop": false,
+      "duration_seconds": 0.48,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 30764,
+      "sha256": "72d9f3002132c2fb9bd9f8253aef664ad02b45fcf050fe9a81d457830cc212a8"
+    },
+    {
+      "path": "effects/reward.wav",
+      "event": "Doğrulanmış ödül",
+      "loop": false,
+      "duration_seconds": 0.505,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 32364,
+      "sha256": "677f9a76caa7a7c79e5e90538199c0bc03caaa693c3702e72df16b9e3ce9e20b"
+    },
+    {
+      "path": "effects/time_bonus.wav",
+      "event": "Ek süre",
+      "loop": false,
+      "duration_seconds": 0.34,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 21804,
+      "sha256": "02b6c11752b33beb8bbb24b0efee27f250e1236082fa6ee2d35c663461f2b6cd"
+    },
+    {
+      "path": "effects/undo.wav",
+      "event": "Geri alma",
+      "loop": false,
+      "duration_seconds": 0.25,
+      "sample_rate": 32000,
+      "channels": 1,
+      "bytes": 16044,
+      "sha256": "14f514fe72ae6b4f1feb3612337518ed66390453c722b30ddf413cd8966209a1"
+    },
+    {
+      "path": "music/classic_music.mp3",
+      "event": "Klasik / görev / bulmaca",
+      "loop": true,
+      "duration_seconds": 40.068,
+      "sample_rate": 32000,
+      "channels": 2,
+      "bytes": 401084,
+      "sha256": "a317d2d6bda0abe06d3209bf740332c2183d9f86b26a9eb2dcb8bb9b536f8f5a"
+    },
+    {
+      "path": "music/menu_music.mp3",
+      "event": "Menü",
+      "loop": true,
+      "duration_seconds": 30.06,
+      "sample_rate": 32000,
+      "channels": 2,
+      "bytes": 301004,
+      "sha256": "43a7bf44d9badc380acada2de5823358f3f51ff29141af504384701ea177bc54"
+    },
+    {
+      "path": "music/timed_music.mp3",
+      "event": "Zamana karşı",
+      "loop": true,
+      "duration_seconds": 32.04,
+      "sample_rate": 32000,
+      "channels": 2,
+      "bytes": 320804,
+      "sha256": "88866eac5785d36659ee11359dc8df26c50a02d6cb80e9afcd1bb8f529d900d7"
+    }
+  ]
+}
